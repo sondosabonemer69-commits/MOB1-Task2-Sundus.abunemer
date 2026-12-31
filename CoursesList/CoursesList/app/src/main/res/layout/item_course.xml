@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:layout_margin="7dp"
+    android:background="@drawable/course_background">
+
+    <ImageView
+        android:id="@+id/imgCourse"
+        android:layout_width="match_parent"
+        android:layout_height="125dp"
+        android:scaleType="centerCrop"
+        android:contentDescription="صورة الدورة التدريبية"/>
+
+    <TextView
+        android:id="@+id/tvCourseName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/course_text"
+        android:layout_marginTop="10dp"/>
+
+    <TextView
+        android:id="@+id/tvCourseLessons"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="13sp"
+        android:textColor="@color/course_secondary_text"
+        android:layout_marginTop="5dp"/>
+
+</LinearLayout>

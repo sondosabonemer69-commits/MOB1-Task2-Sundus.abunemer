@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="screen_background">#FFFAF8</color>
+    <color name="course_text">#49343D</color>
+    <color name="course_secondary_text">#927C85</color>
+    <color name="course_card">#FFF1F3</color>
+    <color name="course_accent">#C76B87</color>
+    <color name="course_border">#EBCAD2</color>
+</resources>
