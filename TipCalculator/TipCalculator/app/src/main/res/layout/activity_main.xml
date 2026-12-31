@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:layoutDirection="rtl">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="حاسبة البقشيش"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="?android:attr/textColorPrimary"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="احسبي البقشيش وإجمالي الفاتورة بسهولة"
+            android:textSize="15sp"
+            android:gravity="center"
+            android:textColor="?android:attr/textColorSecondary"
+            android:layout_marginBottom="28dp"/>
+
+        <!-- قيمة الفاتورة -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="قيمة الفاتورة"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="?android:attr/textColorPrimary"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/etBillAmount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="أدخلي قيمة الفاتورة"
+            android:inputType="numberDecimal"
+            android:singleLine="true"
+            android:padding="14dp"
+            android:textSize="17sp"/>
+
+        <!-- نسبة البقشيش -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="اختاري نسبة البقشيش"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="?android:attr/textColorPrimary"
+            android:layout_marginTop="22dp"/>
+
+        <RadioGroup
+            android:id="@+id/rgTipPercentage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="8dp">
+
+            <RadioButton
+                android:id="@+id/rb10"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="10%"/>
+
+            <RadioButton
+                android:id="@+id/rb15"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="15%"
+                android:checked="true"/>
+
+            <RadioButton
+                android:id="@+id/rb20"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="20%"/>
+
+        </RadioGroup>
+
+        <!-- عدد الأشخاص -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="عدد الأشخاص"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="?android:attr/textColorPrimary"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/etPeopleCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="عدد الأشخاص"
+            android:inputType="number"
+            android:singleLine="true"
+            android:text="1"
+            android:padding="14dp"
+            android:textSize="17sp"/>
+
+        <!-- تقريب البقشيش -->
+        <Switch
+            android:id="@+id/switchRoundUp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="تقريب البقشيش إلى العدد الصحيح الأعلى"
+            android:textSize="15sp"
+            android:layout_marginTop="18dp"/>
+
+        <!-- زر الحساب -->
+        <Button
+            android:id="@+id/btnCalculate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="احسبي المبلغ"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"/>
+
+        <!-- النتائج -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="تفاصيل الحساب"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:textColor="?android:attr/textColorPrimary"
+            android:layout_marginTop="28dp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/tvTipResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="قيمة البقشيش: 0.00 ₪"
+            android:textSize="17sp"
+            android:textColor="?android:attr/textColorPrimary"
+            android:padding="10dp"/>
+
+        <TextView
+            android:id="@+id/tvTotalResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="الإجمالي مع البقشيش: 0.00 ₪"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="?android:attr/textColorPrimary"
+            android:padding="10dp"/>
+
+        <TextView
+            android:id="@+id/tvPersonResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="نصيب كل شخص: 0.00 ₪"
+            android:textSize="17sp"
+            android:textColor="?android:attr/textColorPrimary"
+            android:padding="10dp"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
