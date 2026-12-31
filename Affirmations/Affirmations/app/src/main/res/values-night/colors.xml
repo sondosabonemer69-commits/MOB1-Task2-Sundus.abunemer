@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="affirmation_card">#352B32</color>
+    <color name="affirmation_border">#654451</color>
+    <color name="affirmation_accent">#E7A0B5</color>
+    <color name="affirmation_text">#FFF0F4</color>
+
+</resources>
